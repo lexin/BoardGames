@@ -10,22 +10,42 @@ import SwiftUI
 struct GameDetailsView: View {
     let game: Game
 
+    @Environment(\.verticalSizeClass) private var verticalSizeClass
+
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 20) {
-                CachedImage(url: game.imageURL, maxPixelSize: 1200)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 280)
+        GeometryReader { geometry in
+            let isWide = usesWideLayout(geometry.size.width)
+            // AnyLayout keeps the same views when the layout changes,
+            // so the cover isn't reloaded when the device is folded or rotated.
+            let layout = isWide
+                ? AnyLayout(HStackLayout(alignment: .top, spacing: 32))
+                : AnyLayout(VStackLayout(alignment: .leading, spacing: 20))
 
-                Text(game.name)
-                    .font(.title.bold())
+            ScrollView {
+                layout {
+                    CachedImage(url: game.imageURL, maxPixelSize: 1200)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: isWide ? 480 : 280, alignment: isWide ? .top : .center)
 
-                info
+                    VStack(alignment: .leading, spacing: 20) {
+                        Text(game.name)
+                            .font(.title.bold())
+
+                        info
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .padding(isWide ? 32 : 16)
             }
-            .padding()
         }
         .navigationTitle(game.name)
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Wide: iPad and unfolded iPhone Duo in landscape.
+    /// The height check excludes ordinary iPhones in landscape: they are wide, but too low.
+    private func usesWideLayout(_ width: CGFloat) -> Bool {
+        width >= 700 && verticalSizeClass == .regular
     }
 
     /// Rows with missing values are not shown at all.
@@ -56,4 +76,11 @@ struct GameDetailsView: View {
     NavigationStack {
         GameDetailsView(game: .preview)
     }
+}
+
+#Preview("Wide", traits: .fixedLayout(width: 951, height: 669)) {
+    NavigationStack {
+        GameDetailsView(game: .preview)
+    }
+    .environment(\.verticalSizeClass, .regular)
 }

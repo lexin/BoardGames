@@ -25,14 +25,17 @@ final class CollectionViewModel {
     /// Text from the search field. The view changes it through a binding.
     var searchText = ""
 
-    /// Loaded games that match the search text; all of them when it's empty.
-    var searchResults: [Game] {
+    /// Chosen in the sort menu, also through a binding.
+    var sortOrder: GameSortOrder = .rank
+
+    /// What the list shows: games that match the search text, in the chosen order.
+    var visibleGames: [Game] {
         guard case .loaded(let games) = state else { return [] }
 
         let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !query.isEmpty else { return games }
+        guard !query.isEmpty else { return sortOrder.sort(games) }
 
-        return games.filter { $0.name.localizedStandardContains(query) }
+        return sortOrder.sort(games.filter { $0.name.localizedStandardContains(query) })
     }
 
     private let repository: CollectionRepository

@@ -16,11 +16,8 @@ nonisolated struct CollectionRepository: Sendable {
         self.service = service
     }
 
-    /// Loads the collection sorted by name, ignoring leading articles.
+    /// The order isn't defined: the user chooses it on the screen.
     func loadCollection(for username: String) async throws -> [Game] {
-        let games = try await service.collection(for: username)
-        return games.sorted {
-            $0.sortName.localizedStandardCompare($1.sortName) == .orderedAscending
-        }
+        try await service.collection(for: username)
     }
 }

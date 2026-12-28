@@ -32,7 +32,9 @@ struct CollectionView: View {
             ProgressView("Loading games…")
 
         case .loaded:
-            List(viewModel.searchResults) { game in
+            let games = viewModel.visibleGames
+
+            List(games) { game in
                 Button {
                     onSelect(game)
                 } label: {
@@ -42,11 +44,14 @@ struct CollectionView: View {
             }
             // An overlay keeps the List, and its search field, on screen.
             .overlay {
-                if viewModel.searchResults.isEmpty {
+                if games.isEmpty {
                     ContentUnavailableView.search(text: viewModel.searchText)
                 }
             }
             .searchable(text: $viewModel.searchText, prompt: "Search games")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) { sortMenu }
+            }
 
         case .empty:
             ContentUnavailableView(
@@ -65,6 +70,19 @@ struct CollectionView: View {
                     Task { await viewModel.load() }
                 }
                 .buttonStyle(.borderedProminent)
+            }
+        }
+    }
+}
+
+private extension CollectionView {
+    /// A Picker inside a Menu shows a checkmark next to the selected option.
+    var sortMenu: some View {
+        Menu("Sort", systemImage: "arrow.up.arrow.down") {
+            Picker("Sort by", selection: $viewModel.sortOrder) {
+                ForEach(GameSortOrder.allCases) { order in
+                    Text(order.title).tag(order)
+                }
             }
         }
     }

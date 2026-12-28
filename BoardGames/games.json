@@ -1,6 +1,7 @@
 [
   {
     "id": 526,
+    "collectionID": 145077606,
     "name": "Abalone",
     "sortName": "Abalone",
     "yearPublished": 1987,
@@ -18,6 +19,7 @@
   },
   {
     "id": 422732,
+    "collectionID": 137208716,
     "name": "Agent Avenue",
     "sortName": "Agent Avenue",
     "yearPublished": 2024,
@@ -35,6 +37,7 @@
   },
   {
     "id": 314088,
+    "collectionID": 139099247,
     "name": "Agropolis",
     "sortName": "Agropolis",
     "yearPublished": 2021,
@@ -52,6 +55,7 @@
   },
   {
     "id": 357563,
+    "collectionID": 142520776,
     "name": "Akropolis",
     "sortName": "Akropolis",
     "yearPublished": 2022,
@@ -69,6 +73,7 @@
   },
   {
     "id": 358661,
+    "collectionID": 134983561,
     "name": "Andromeda's Edge",
     "sortName": "Andromeda's Edge",
     "yearPublished": 2024,
@@ -86,6 +91,7 @@
   },
   {
     "id": 285967,
+    "collectionID": 147973145,
     "name": "Ankh: Gods of Egypt",
     "sortName": "Ankh: Gods of Egypt",
     "yearPublished": 2021,
@@ -103,6 +109,7 @@
   },
   {
     "id": 403160,
+    "collectionID": 131166478,
     "name": "Aridnyk",
     "sortName": "Aridnyk",
     "yearPublished": 2024,
@@ -121,6 +128,7 @@
   },
   {
     "id": 299571,
+    "collectionID": 147973160,
     "name": "Bandida",
     "sortName": "Bandida",
     "yearPublished": 2020,
@@ -138,6 +146,7 @@
   },
   {
     "id": 362976,
+    "collectionID": 135146988,
     "name": "Beacon Patrol",
     "sortName": "Beacon Patrol",
     "yearPublished": 2023,
@@ -155,6 +164,7 @@
   },
   {
     "id": 413246,
+    "collectionID": 143784020,
     "name": "Bomb Busters",
     "sortName": "Bomb Busters",
     "yearPublished": 2024,
@@ -172,6 +182,7 @@
   },
   {
     "id": 227466,
+    "collectionID": 145077635,
     "name": "Break the Code",
     "sortName": "Break the Code",
     "yearPublished": 2017,
@@ -189,6 +200,7 @@
   },
   {
     "id": 283155,
+    "collectionID": 135146845,
     "name": "Calico",
     "sortName": "Calico",
     "yearPublished": 2020,
@@ -206,6 +218,7 @@
   },
   {
     "id": 290236,
+    "collectionID": 135146900,
     "name": "Canvas",
     "sortName": "Canvas",
     "yearPublished": 2021,
@@ -223,6 +236,7 @@
   },
   {
     "id": 263918,
+    "collectionID": 135146916,
     "name": "Cartographers",
     "sortName": "Cartographers",
     "yearPublished": 2019,
@@ -240,6 +254,7 @@
   },
   {
     "id": 205398,
+    "collectionID": 135146860,
     "name": "Citadels",
     "sortName": "Citadels",
     "yearPublished": 2016,
@@ -257,6 +272,7 @@
   },
   {
     "id": 365717,
+    "collectionID": 135146732,
     "name": "Clank!: Catacombs",
     "sortName": "Clank!: Catacombs",
     "yearPublished": 2022,
@@ -274,6 +290,7 @@
   },
   {
     "id": 304051,
+    "collectionID": 135146822,
     "name": "Creature Comforts",
     "sortName": "Creature Comforts",
     "yearPublished": 2022,
@@ -291,6 +308,7 @@
   },
   {
     "id": 380619,
+    "collectionID": 134983569,
     "name": "Cyclades: Legendary Edition",
     "sortName": "Cyclades: Legendary Edition",
     "yearPublished": 2024,
@@ -308,6 +326,7 @@
   },
   {
     "id": 42777,
+    "collectionID": 145077621,
     "name": "Daldøs",
     "sortName": "Daldøs",
     "imageURL": "https://cf.geekdo-images.com/qrNvfOxGBeUsQdcA-M22KA__original/img/EJZSVvvM1NSax_JhFEtcdyhvDW0=/0x0/filters:format(jpeg)/pic483869.jpg",
@@ -323,6 +342,7 @@
   },
   {
     "id": 447243,
+    "collectionID": 135399338,
     "name": "Duel for Cardia",
     "sortName": "Duel for Cardia",
     "yearPublished": 2025,
@@ -340,6 +360,7 @@
   },
   {
     "id": 316554,
+    "collectionID": 135146641,
     "name": "Dune: Imperium",
     "sortName": "Dune: Imperium",
     "yearPublished": 2020,
@@ -357,6 +378,7 @@
   },
   {
     "id": 11542,
+    "collectionID": 145077583,
     "name": "Eclipse",
     "sortName": "Eclipse",
     "yearPublished": 1999,
@@ -374,6 +396,7 @@
   },
   {
     "id": 336986,
+    "collectionID": 143784009,
     "name": "Flamecraft",
     "sortName": "Flamecraft",
     "yearPublished": 2022,
@@ -391,6 +414,7 @@
   },
   {
     "id": 328326,
+    "collectionID": 151080782,
     "name": "Fleet: The Dice Game (Second Edition)",
     "sortName": "Fleet: The Dice Game (Second Edition)",
     "yearPublished": 2020,
@@ -408,6 +432,7 @@
   },
   {
     "id": 420087,
+    "collectionID": 144432317,
     "name": "Flip 7",
     "sortName": "Flip 7",
     "yearPublished": 2024,
@@ -425,6 +450,7 @@
   },
   {
     "id": 352418,
+    "collectionID": 153154390,
     "name": "Fliptown",
     "sortName": "Fliptown",
     "yearPublished": 2023,
@@ -442,6 +468,7 @@
   },
   {
     "id": 298383,
+    "collectionID": 148876379,
     "name": "Golem",
     "sortName": "Golem",
     "yearPublished": 2021,
@@ -459,6 +486,7 @@
   },
   {
     "id": 341169,
+    "collectionID": 135146629,
     "name": "Great Western Trail: Second Edition",
     "sortName": "Great Western Trail: Second Edition",
     "yearPublished": 2021,
@@ -476,6 +504,7 @@
   },
   {
     "id": 158600,
+    "collectionID": 135146777,
     "name": "Hanamikoji",
     "sortName": "Hanamikoji",
     "yearPublished": 2013,
@@ -493,6 +522,7 @@
   },
   {
     "id": 414317,
+    "collectionID": 148375609,
     "name": "Harmonies",
     "sortName": "Harmonies",
     "yearPublished": 2024,
@@ -510,6 +540,7 @@
   },
   {
     "id": 366013,
+    "collectionID": 135146654,
     "name": "Heat: Pedal to the Metal",
     "sortName": "Heat: Pedal to the Metal",
     "yearPublished": 2022,
@@ -527,6 +558,7 @@
   },
   {
     "id": 348447,
+    "collectionID": 135146921,
     "name": "Hens",
     "sortName": "Hens",
     "yearPublished": 2023,
@@ -544,6 +576,7 @@
   },
   {
     "id": 436038,
+    "collectionID": 153154408,
     "name": "Hercules and the 12 Labors",
     "sortName": "Hercules and the 12 Labors",
     "yearPublished": 2025,
@@ -561,6 +594,7 @@
   },
   {
     "id": 318243,
+    "collectionID": 149563203,
     "name": "Hitster",
     "sortName": "Hitster",
     "yearPublished": 2022,
@@ -578,6 +612,7 @@
   },
   {
     "id": 450175,
+    "collectionID": 149563207,
     "name": "Hitster Rock: Bob!",
     "sortName": "Hitster Rock: Bob!",
     "yearPublished": 2025,
@@ -595,6 +630,7 @@
   },
   {
     "id": 154597,
+    "collectionID": 135146958,
     "name": "Hive Pocket",
     "sortName": "Hive Pocket",
     "yearPublished": 2010,
@@ -611,6 +647,7 @@
   },
   {
     "id": 177524,
+    "collectionID": 135146910,
     "name": "ICECOOL",
     "sortName": "ICECOOL",
     "yearPublished": 2016,
@@ -628,6 +665,7 @@
   },
   {
     "id": 376683,
+    "collectionID": 143784018,
     "name": "In the Footsteps of Darwin",
     "sortName": "In the Footsteps of Darwin",
     "yearPublished": 2023,
@@ -645,6 +683,7 @@
   },
   {
     "id": 30179,
+    "collectionID": 145077584,
     "name": "Inside",
     "sortName": "Inside",
     "yearPublished": 2007,
@@ -662,6 +701,7 @@
   },
   {
     "id": 54043,
+    "collectionID": 135146771,
     "name": "Jaipur",
     "sortName": "Jaipur",
     "yearPublished": 2009,
@@ -679,6 +719,7 @@
   },
   {
     "id": 374201,
+    "collectionID": 138536398,
     "name": "Lata",
     "sortName": "Lata",
     "yearPublished": 2023,
@@ -696,6 +737,7 @@
   },
   {
     "id": 211940,
+    "collectionID": 135146976,
     "name": "Level 10",
     "sortName": "Level 10",
     "yearPublished": 2016,
@@ -713,6 +755,7 @@
   },
   {
     "id": 140620,
+    "collectionID": 149004024,
     "name": "Lewis & Clark: The Expedition",
     "sortName": "Lewis & Clark: The Expedition",
     "yearPublished": 2013,
@@ -730,6 +773,7 @@
   },
   {
     "id": 216459,
+    "collectionID": 153154395,
     "name": "The Lost Expedition",
     "sortName": "Lost Expedition",
     "yearPublished": 2017,
@@ -747,6 +791,7 @@
   },
   {
     "id": 312484,
+    "collectionID": 135146646,
     "name": "Lost Ruins of Arnak",
     "sortName": "Lost Ruins of Arnak",
     "yearPublished": 2020,
@@ -764,6 +809,7 @@
   },
   {
     "id": 371330,
+    "collectionID": 143783961,
     "name": "Luthier",
     "sortName": "Luthier",
     "yearPublished": 2025,
@@ -781,6 +827,7 @@
   },
   {
     "id": 10630,
+    "collectionID": 134988705,
     "name": "Memoir '44",
     "sortName": "Memoir '44",
     "yearPublished": 2004,
@@ -798,6 +845,7 @@
   },
   {
     "id": 244992,
+    "collectionID": 135146973,
     "name": "The Mind",
     "sortName": "Mind",
     "yearPublished": 2018,
@@ -815,6 +863,7 @@
   },
   {
     "id": 345584,
+    "collectionID": 141933867,
     "name": "Mindbug: First Contact",
     "sortName": "Mindbug: First Contact",
     "yearPublished": 2022,
@@ -832,6 +881,7 @@
   },
   {
     "id": 358124,
+    "collectionID": 148375624,
     "name": "Mists over Carcassonne",
     "sortName": "Mists over Carcassonne",
     "yearPublished": 2022,
@@ -849,6 +899,7 @@
   },
   {
     "id": 21763,
+    "collectionID": 135146807,
     "name": "Mr. Jack",
     "sortName": "Mr. Jack",
     "yearPublished": 2006,
@@ -866,6 +917,7 @@
   },
   {
     "id": 181304,
+    "collectionID": 135146880,
     "name": "Mysterium",
     "sortName": "Mysterium",
     "yearPublished": 2015,
@@ -883,6 +935,7 @@
   },
   {
     "id": 353545,
+    "collectionID": 148375616,
     "name": "Next Station: London",
     "sortName": "Next Station: London",
     "yearPublished": 2022,
@@ -900,6 +953,7 @@
   },
   {
     "id": 194879,
+    "collectionID": 135146670,
     "name": "Not Alone",
     "sortName": "Not Alone",
     "yearPublished": 2016,
@@ -917,6 +971,7 @@
   },
   {
     "id": 406854,
+    "collectionID": 139888418,
     "name": "Odin",
     "sortName": "Odin",
     "yearPublished": 2024,
@@ -934,6 +989,7 @@
   },
   {
     "id": 293835,
+    "collectionID": 138536404,
     "name": "Oltréé",
     "sortName": "Oltréé",
     "yearPublished": 2021,
@@ -951,6 +1007,7 @@
   },
   {
     "id": 30549,
+    "collectionID": 135146698,
     "name": "Pandemic",
     "sortName": "Pandemic",
     "yearPublished": 2008,
@@ -968,6 +1025,7 @@
   },
   {
     "id": 161936,
+    "collectionID": 146315940,
     "name": "Pandemic Legacy: Season 1",
     "sortName": "Pandemic Legacy: Season 1",
     "yearPublished": 2015,
@@ -985,6 +1043,7 @@
   },
   {
     "id": 234671,
+    "collectionID": 135146712,
     "name": "Pandemic: Rising Tide",
     "sortName": "Pandemic: Rising Tide",
     "yearPublished": 2017,
@@ -1002,6 +1061,7 @@
   },
   {
     "id": 403258,
+    "collectionID": 135146936,
     "name": "Pikit",
     "sortName": "Pikit",
     "yearPublished": 2024,
@@ -1019,6 +1079,7 @@
   },
   {
     "id": 13745,
+    "collectionID": 145077614,
     "name": "Puluc",
     "sortName": "Puluc",
     "imageURL": "https://cf.geekdo-images.com/KKHHona1gX5nIpVAw7A9mw__original/img/uVlnmVybvEpjkO-QBLXR3zRZRnc=/0x0/filters:format(jpeg)/pic1980222.jpg",
@@ -1033,6 +1094,7 @@
   },
   {
     "id": 1419,
+    "collectionID": 145077590,
     "name": "Pylos",
     "sortName": "Pylos",
     "yearPublished": 1993,
@@ -1050,6 +1112,7 @@
   },
   {
     "id": 244521,
+    "collectionID": 135146891,
     "name": "Quacks",
     "sortName": "Quacks",
     "yearPublished": 2018,
@@ -1067,6 +1130,7 @@
   },
   {
     "id": 217372,
+    "collectionID": 149212857,
     "name": "The Quest for El Dorado",
     "sortName": "Quest for El Dorado",
     "yearPublished": 2017,
@@ -1084,6 +1148,7 @@
   },
   {
     "id": 624,
+    "collectionID": 145077598,
     "name": "Quoridor",
     "sortName": "Quoridor",
     "yearPublished": 1997,
@@ -1101,6 +1166,7 @@
   },
   {
     "id": 402679,
+    "collectionID": 153154413,
     "name": "Rock Hard: 1977",
     "sortName": "Rock Hard: 1977",
     "yearPublished": 2024,
@@ -1118,6 +1184,7 @@
   },
   {
     "id": 127024,
+    "collectionID": 135146883,
     "name": "Room 25",
     "sortName": "Room 25",
     "yearPublished": 2013,
@@ -1135,6 +1202,7 @@
   },
   {
     "id": 9220,
+    "collectionID": 135146947,
     "name": "Saboteur",
     "sortName": "Saboteur",
     "yearPublished": 2004,
@@ -1152,6 +1220,7 @@
   },
   {
     "id": 291453,
+    "collectionID": 138757179,
     "name": "SCOUT",
     "sortName": "SCOUT",
     "yearPublished": 2019,
@@ -1169,6 +1238,7 @@
   },
   {
     "id": 373106,
+    "collectionID": 135146760,
     "name": "Sky Team",
     "sortName": "Sky Team",
     "yearPublished": 2023,
@@ -1186,6 +1256,7 @@
   },
   {
     "id": 374173,
+    "collectionID": 145557690,
     "name": "Star Wars: The Deckbuilding Game",
     "sortName": "Star Wars: The Deckbuilding Game",
     "yearPublished": 2023,
@@ -1203,6 +1274,7 @@
   },
   {
     "id": 363648,
+    "collectionID": 135146998,
     "name": "Steps",
     "sortName": "Steps",
     "yearPublished": 2022,
@@ -1219,6 +1291,7 @@
   },
   {
     "id": 425505,
+    "collectionID": 149004032,
     "name": "Storyfold: Wildwoods",
     "sortName": "Storyfold: Wildwoods",
     "yearPublished": 2025,
@@ -1236,6 +1309,7 @@
   },
   {
     "id": 374502,
+    "collectionID": 135147065,
     "name": "Stranger Things: Upside Down",
     "sortName": "Stranger Things: Upside Down",
     "yearPublished": 2023,
@@ -1253,6 +1327,7 @@
   },
   {
     "id": 1917,
+    "collectionID": 135146799,
     "name": "Stratego",
     "sortName": "Stratego",
     "yearPublished": 1946,
@@ -1270,6 +1345,7 @@
   },
   {
     "id": 202670,
+    "collectionID": 135146834,
     "name": "Ticket to Ride: Rails & Sails",
     "sortName": "Ticket to Ride: Rails & Sails",
     "yearPublished": 2016,
@@ -1287,6 +1363,7 @@
   },
   {
     "id": 306735,
+    "collectionID": 135146691,
     "name": "Under Falling Skies",
     "sortName": "Under Falling Skies",
     "yearPublished": 2020,
@@ -1304,6 +1381,7 @@
   },
   {
     "id": 274638,
+    "collectionID": 135146767,
     "name": "Unmatched: Robin Hood vs. Bigfoot",
     "sortName": "Unmatched: Robin Hood vs. Bigfoot",
     "yearPublished": 2019,
@@ -1321,6 +1399,7 @@
   },
   {
     "id": 415945,
+    "collectionID": 134983613,
     "name": "Unmatched: Slings and Arrows",
     "sortName": "Unmatched: Slings and Arrows",
     "yearPublished": 2024,
@@ -1338,6 +1417,7 @@
   },
   {
     "id": 350736,
+    "collectionID": 151080791,
     "name": "Voyages",
     "sortName": "Voyages",
     "yearPublished": 2021,
@@ -1355,6 +1435,7 @@
   },
   {
     "id": 233867,
+    "collectionID": 139099242,
     "name": "Welcome To...",
     "sortName": "Welcome To...",
     "yearPublished": 2018,
@@ -1372,6 +1453,7 @@
   },
   {
     "id": 366161,
+    "collectionID": 135146725,
     "name": "Wingspan Asia",
     "sortName": "Wingspan Asia",
     "yearPublished": 2022,
@@ -1389,6 +1471,7 @@
   },
   {
     "id": 439816,
+    "collectionID": 143783978,
     "name": "Загублені руїни Арнаку: Звивисті стежки",
     "sortName": "Загублені руїни Арнаку: Звивисті стежки",
     "yearPublished": 2025,

@@ -26,6 +26,18 @@ struct GameRow: View {
                         .foregroundStyle(.secondary)
                 }
             }
+
+            Spacer() // pushes the rank to the right edge
+
+            HStack(spacing: 4) {
+                Image(systemName: "crown.fill")
+                    .imageScale(.small)
+                Text(game.rank.map { "\($0)" } ?? "–")
+                    .monospacedDigit()
+            }
+            .font(.subheadline)
+            .foregroundStyle(.secondary)
+            .fixedSize() // a long name wraps, the rank is never cut
         }
     }
 }

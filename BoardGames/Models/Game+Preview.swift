@@ -11,6 +11,7 @@ nonisolated extension Game {
     /// Sample game for SwiftUI previews.
     static let preview = Game(
         id: 283155,
+        collectionID: 135146845,
         name: "Calico",
         sortName: "Calico",
         imageURL: URL(string: "https://cf.geekdo-images.com/qGkU6XsF1448F_A4P8TY5Q__original/img/sm-qIkkIoKuYRUgkfP6kkXTm1QY=/0x0/filters:format(jpeg)/pic8124431.jpg")!,

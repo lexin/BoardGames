@@ -13,6 +13,9 @@ import Foundation
 /// and plain data should be usable from any actor.
 nonisolated struct Game: Codable, Identifiable, Hashable, Sendable {
     let id: Int
+    /// Id of the collection entry. Newer entries have bigger ids,
+    /// so it tells us the order in which games were added.
+    let collectionID: Int
     let name: String
     /// Name without the leading article: "The Mind" -> "Mind".
     let sortName: String

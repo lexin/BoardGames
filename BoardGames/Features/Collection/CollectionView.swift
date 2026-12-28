@@ -11,8 +11,12 @@ struct CollectionView: View {
 
     @State private var viewModel: CollectionViewModel
 
-    init(viewModel: CollectionViewModel) {
+    /// The view reports the tap; the coordinator decides what opens.
+    private let onSelect: (Game) -> Void
+
+    init(viewModel: CollectionViewModel, onSelect: @escaping (Game) -> Void) {
         _viewModel = State(initialValue: viewModel)
+        self.onSelect = onSelect
     }
 
     var body: some View {
@@ -29,7 +33,12 @@ struct CollectionView: View {
 
         case .loaded(let games):
             List(games) { game in
-                GameRow(game: game)
+                Button {
+                    onSelect(game)
+                } label: {
+                    GameRow(game: game)
+                }
+                .tint(.primary) // otherwise the text is blue, like a link
             }
 
         case .empty:
@@ -71,7 +80,8 @@ private func makeCollectionPreview(_ service: any CollectionService) -> some Vie
             viewModel: CollectionViewModel(
                 repository: CollectionRepository(service: service),
                 username: "preview"
-            )
+            ),
+            onSelect: { _ in }
         )
     }
 }

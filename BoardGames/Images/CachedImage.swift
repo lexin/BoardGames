@@ -15,11 +15,13 @@ struct CachedImage: View {
     }
 
     private let url: URL
+    private let maxPixelSize: CGFloat?
     private let loader: ImageLoader
     @State private var phase: Phase = .loading
 
-    init(url: URL, loader: ImageLoader = .shared) {
+    init(url: URL, maxPixelSize: CGFloat? = nil, loader: ImageLoader = .shared) {
         self.url = url
+        self.maxPixelSize = maxPixelSize
         self.loader = loader
     }
 
@@ -46,7 +48,7 @@ struct CachedImage: View {
 
     private func load() async {
         do {
-            let image = try await loader.image(for: url)
+            let image = try await loader.image(for: url, maxPixelSize: maxPixelSize)
             // The row may be gone, or show another game by now.
             guard !Task.isCancelled else { return }
             phase = .loaded(image)

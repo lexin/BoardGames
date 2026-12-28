@@ -22,6 +22,19 @@ final class CollectionViewModel {
     /// Only the view model changes the state; the view just reads it.
     private(set) var state: State = .loading
 
+    /// Text from the search field. The view changes it through a binding.
+    var searchText = ""
+
+    /// Loaded games that match the search text; all of them when it's empty.
+    var searchResults: [Game] {
+        guard case .loaded(let games) = state else { return [] }
+
+        let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !query.isEmpty else { return games }
+
+        return games.filter { $0.name.localizedStandardContains(query) }
+    }
+
     private let repository: CollectionRepository
     private let username: String
 

@@ -31,8 +31,8 @@ struct CollectionView: View {
         case .loading:
             ProgressView("Loading games…")
 
-        case .loaded(let games):
-            List(games) { game in
+        case .loaded:
+            List(viewModel.searchResults) { game in
                 Button {
                     onSelect(game)
                 } label: {
@@ -40,6 +40,13 @@ struct CollectionView: View {
                 }
                 .tint(.primary) // otherwise the text is blue, like a link
             }
+            // An overlay keeps the List, and its search field, on screen.
+            .overlay {
+                if viewModel.searchResults.isEmpty {
+                    ContentUnavailableView.search(text: viewModel.searchText)
+                }
+            }
+            .searchable(text: $viewModel.searchText, prompt: "Search games")
 
         case .empty:
             ContentUnavailableView(

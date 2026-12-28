@@ -12,13 +12,7 @@ struct GameRow: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            AsyncImage(url: game.thumbnailURL) { image in
-                image
-                    .resizable()
-                    .scaledToFit()
-            } placeholder: {
-                Color.secondary.opacity(0.15)
-            }
+            CachedImage(url: game.thumbnailURL)
             .frame(width: 56, height: 56)
             .clipShape(.rect(cornerRadius: 8))
 

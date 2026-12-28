@@ -13,8 +13,8 @@ struct GameRow: View {
     var body: some View {
         HStack(spacing: 12) {
             CachedImage(url: game.thumbnailURL)
-            .frame(width: 56, height: 56)
-            .clipShape(.rect(cornerRadius: 8))
+                .clipShape(.rect(cornerRadius: 4)) // before frame: rounds the image, not the box
+                .frame(width: 56, height: 56)
 
             VStack(alignment: .leading, spacing: 4) {
                 Text(game.name)

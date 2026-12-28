@@ -7,15 +7,18 @@
 
 import SwiftUI
 
+/// Root view. Creates the objects by hand for now;
+/// this moves to AppDependencies in the dependency injection step.
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, board games!")
+        NavigationStack {
+            CollectionView(
+                viewModel: CollectionViewModel(
+                    repository: CollectionRepository(service: MockCollectionService()),
+                    username: "lexinua"
+                )
+            )
         }
-        .padding()
     }
 }
 
